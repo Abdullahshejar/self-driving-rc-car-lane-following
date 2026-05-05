@@ -3,6 +3,9 @@
 ## Overview
 Autonomous lane-following robot using Raspberry Pi, computer vision, and differential drive control. The system detects the drivable lane region in real time and computes steering corrections using a PD controller.
 
+## Code
+Main implementation is available in `lane_follower.py`
+
 ## System Pipeline
 Camera → OpenCV Perception → Lane Centroid Detection → PD Control → PWM Motor Control → Differential Drive
 
